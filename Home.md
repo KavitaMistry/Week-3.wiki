@@ -1,0 +1,1 @@
+[[image/Palace1.jpg]]
